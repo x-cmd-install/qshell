@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8825784,
       "digest": "sha256:b92436f86e394e990abee3a671210602af8586ef3beb457171690a1e1f9e1efa",
-      "download_count": 41,
+      "download_count": 43,
       "created_at": "2026-11-18T10:14:00Z",
       "updated_at": "2026-11-18T10:14:01Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-darwin-amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8080904,
       "digest": "sha256:94b3aa826bfe670d622741b65862bf14aa4ad1bab6ddaf497c6a9892ed40432b",
-      "download_count": 72,
+      "download_count": 74,
       "created_at": "2026-11-18T10:18:06Z",
       "updated_at": "2026-11-18T10:18:06Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-darwin-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:1813d9de8536a3282838e424e20832c8573e95baf7acf0936b01143a852d66a7",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-11-18T10:18:07Z",
       "updated_at": "2026-11-18T10:18:07Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-darwin-arm64.tar.gz.md5"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8659532,
       "digest": "sha256:00948f3af4529dc69b2c93d3bc35e7ebf6374f2648ef7749be32440f33dcf9d3",
-      "download_count": 193,
+      "download_count": 230,
       "created_at": "2026-11-18T10:27:15Z",
       "updated_at": "2026-11-18T10:27:16Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-linux-amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:3b715cfe5231da5234452b3e673ff27d9128e28379a00e35867fbc9dc8047d02",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-11-18T10:27:16Z",
       "updated_at": "2026-11-18T10:27:16Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-linux-amd64.tar.gz.md5"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8146138,
       "digest": "sha256:7d09fca0f7c44652972550722218b53b0a26b5ae51337b4f2fac05e9c4c76fa7",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-18T10:32:33Z",
       "updated_at": "2026-11-18T10:32:34Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-linux-arm.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 7719277,
       "digest": "sha256:4e3027d0974b86bf0ad44b5996c5f303661b274b22ad0f6b50c24292ac3ced40",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-18T10:37:38Z",
       "updated_at": "2026-11-18T10:37:39Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-linux-arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 8161335,
       "digest": "sha256:508805615a16f4cdf168ad0cc0e2abc4391138bc39977067ca1e021d36b05f1b",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-18T11:03:57Z",
       "updated_at": "2026-11-18T11:03:58Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-linux-loong64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 8547274,
       "digest": "sha256:ddd47fe59b2c44bd445f8fee0d399c1beee34d4732f47f9841796108e545b962",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-11-18T11:15:51Z",
       "updated_at": "2026-11-18T11:15:51Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-windows-386.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 8886270,
       "digest": "sha256:5ebfc89ece40ac64b420ed7ef6e4be4e21f1feaba371db34c242ddd2707892b6",
-      "download_count": 149,
+      "download_count": 153,
       "created_at": "2026-11-18T11:21:20Z",
       "updated_at": "2026-11-18T11:21:21Z",
       "browser_download_url": "https://github.com/qiniu/qshell/releases/download/v2.22.1/qshell-v2.22.1-windows-amd64.zip"
