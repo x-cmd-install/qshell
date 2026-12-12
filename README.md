@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 3 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-12 | 7 | 8 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-12 | 7 | 8 | 0 | 0 | 0 | 9 |
-| last180d | 2026-06-14 | 12 | 14 | 0 | 1 | 0 | 16 |
-| 360d | 2025-12-16 | 22 | 37 | 0 | 1 | 0 | 68 |
-| last720d | 2024-12-21 | 24 | 43 | 0 | 1 | 0 | 93 |
+| 30d | 2026-11-12 | 2 | 3 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-13 | 7 | 8 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-13 | 7 | 8 | 0 | 0 | 0 | 9 |
+| last180d | 2026-06-15 | 12 | 14 | 0 | 1 | 0 | 16 |
+| 360d | 2025-12-17 | 22 | 37 | 0 | 1 | 0 | 68 |
+| last720d | 2024-12-22 | 24 | 43 | 0 | 1 | 0 | 93 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for qshell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:20:38Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:48:50Z._
